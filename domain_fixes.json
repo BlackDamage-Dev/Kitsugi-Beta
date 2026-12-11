@@ -1,11 +1,11 @@
 {
   "_comment": "Kitsugi Eklenti Domain Listesi — GitHub Actions + AI tarafından otomatik güncellenir.",
   "_format": "eklentiAdi (küçük harf) → güncel ana URL",
-  "_updated": "2026-12-10 04:35 UTC",
+  "_updated": "2026-12-11 04:27 UTC",
   "_stats": {
     "total": 68,
     "added": 0,
-    "removed": 2,
+    "removed": 0,
     "changed": 0,
     "ai_assisted": 0,
     "blocked": 162
