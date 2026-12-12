@@ -1,21 +1,19 @@
 {
   "_comment": "Kitsugi Eklenti Domain Listesi — GitHub Actions + AI tarafından otomatik güncellenir.",
   "_format": "eklentiAdi (küçük harf) → güncel ana URL",
-  "_updated": "2026-12-11 04:27 UTC",
+  "_updated": "2026-12-12 17:32 UTC",
   "_stats": {
-    "total": 68,
+    "total": 66,
     "added": 0,
-    "removed": 0,
+    "removed": 2,
     "changed": 0,
     "ai_assisted": 0,
-    "blocked": 162
+    "blocked": 163
   },
   "domains": {
     "animecix": "https://animecix.tv",
     "animeytx": "https://animeyt.cc",
     "anizium": "https://api.anizium.co",
-    "asyaanimeleri": "https://asyaanimeleri.top",
-    "asyaanimeleri2": "https://asyaanimeleri.top",
     "asyawatch": "https://asyawatch.com",
     "cizgimax": "https://cizgimax.online",
     "cizgivedizi": "https://cizgivedizi.com",
@@ -92,6 +90,7 @@
     "animeav",
     "animejara",
     "animeworld",
+    "asyaanimeleri",
     "asyafilmizlesene",
     "aznude",
     "badtv",
