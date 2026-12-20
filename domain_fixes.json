@@ -1,14 +1,14 @@
 {
   "_comment": "Kitsugi Eklenti Domain Listesi — GitHub Actions + AI tarafından otomatik güncellenir.",
   "_format": "eklentiAdi (küçük harf) → güncel ana URL",
-  "_updated": "2026-12-19 08:47 UTC",
+  "_updated": "2026-12-20 08:52 UTC",
   "_stats": {
-    "total": 66,
+    "total": 64,
     "added": 0,
-    "removed": 0,
+    "removed": 2,
     "changed": 0,
     "ai_assisted": 0,
-    "blocked": 163
+    "blocked": 164
   },
   "domains": {
     "animecix": "https://animecix.tv",
@@ -46,8 +46,6 @@
     "iwatchtheoffice": "https://iwatchtheoffice.cc",
     "jetfilmizle": "https://jetfilmizle.now",
     "jpfilms": "https://kodasusaka.com",
-    "kanal 7": "https://www.kanal7.com",
-    "kanal7": "https://www.kanal7.com",
     "koreanturk": "https://www.koreanturk.com",
     "kultfilmler": "https://kultfilmler.net",
     "netflixmirror": "https://netmirror.online",
@@ -151,6 +149,7 @@
     "javguru",
     "javseen",
     "javtiful",
+    "kanal 7",
     "kisskh",
     "kopeda",
     "koreanpornmovie",
